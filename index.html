@@ -3,43 +3,101 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#155c45">
-  <meta name="description" content="Карточка литовского слова vanduo — вода">
+  <meta name="theme-color" content="#0b6b48">
+  <meta name="description" content="Демонстрационная карточка литовского слова vanduo — вода">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <title>VANDUO — вода | Lietuvių A2</title>
+  <title>vanduo — Lietuvių A2</title>
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <main class="page">
-    <header class="topline"><span class="brand">LIETUVIŲ A2</span><span class="tag">ДЕМО · 1 КАРТОЧКА</span></header>
-    <article class="card" aria-labelledby="word">
-      <div class="eyebrow">СУЩЕСТВИТЕЛЬНОЕ · МУЖСКОЙ РОД</div>
-      <h1 id="word">VANDUO</h1>
-      <div class="translation">вода</div>
-      <div class="rule"></div>
-      <section class="forms" aria-label="Формы слова">
-        <div class="form"><span class="case">Именительный · kas?</span><strong>vanduo</strong><span class="ru">вода</span><button data-say="vanduo" aria-label="Прослушать vanduo">▶</button></div>
-        <div class="form"><span class="case">Родительный · ko?</span><strong>vandens</strong><span class="ru">воды</span><button data-say="vandens" aria-label="Прослушать vandens">▶</button></div>
-        <div class="form"><span class="case">Винительный · ką?</span><strong>vandenį</strong><span class="ru">воду</span><button data-say="vandenį" aria-label="Прослушать vandenį">▶</button></div>
-        <div class="form"><span class="case">Множественное число</span><strong>vandenys</strong><span class="ru">воды</span><button data-say="vandenys" aria-label="Прослушать vandenys">▶</button></div>
-      </section>
-      <div class="rule"></div>
-      <section class="examples">
-        <div class="example"><p lang="lt">Vanduo yra šaltas.</p><span>Вода холодная.</span><button data-say="Vanduo yra šaltas." aria-label="Прослушать пример">▶</button></div>
-        <div class="example"><p lang="lt">Norėčiau vandens.</p><span>Я хотел(а) бы воды.</span><button data-say="Norėčiau vandens." aria-label="Прослушать пример">▶</button></div>
-        <div class="example"><p lang="lt">Aš geriu vandenį.</p><span>Я пью воду.</span><button data-say="Aš geriu vandenį." aria-label="Прослушать пример">▶</button></div>
-      </section>
-      <footer class="footer">I скл. · особая форма <b>-uo / -ens</b></footer>
+    <header class="topline">
+      <a class="brand" href="./" aria-label="Lietuvių A2">
+        <span class="flag" aria-hidden="true"><i></i><i></i><i></i></span>
+        Lietuvių A2
+      </a>
+      <span class="demo-tag">ДЕМО · 1 КАРТОЧКА</span>
+    </header>
+
+    <article class="card flash" aria-labelledby="word">
+      <div class="tag">НОВОЕ СЛОВО · УРОК 4</div>
+
+      <div class="word" id="word">
+        <span class="g-ico g-m" title="мужской род" aria-hidden="true">
+          <svg viewBox="0 0 24 30"><circle cx="12" cy="5.2" r="4.2"></circle><polygon points="2,11 22,11 12,28"></polygon></svg>
+        </span>
+        vanduo
+        <button class="speak" data-say="vanduo" title="Прослушать" aria-label="Прослушать vanduo">🔊</button>
+      </div>
+
+      <div class="pos">
+        <span>сущ.</span>
+        <span class="decl decl-5">V скл. · -uo / -ens</span>
+      </div>
+      <div class="ru">вода</div>
+
+      <table class="forms" aria-label="Формы слова vanduo">
+        <tbody>
+          <tr>
+            <th scope="row">род.</th>
+            <td><span class="stem">vand</span><span class="end">ens</span>
+              <button class="speak" data-say="vandens" title="Прослушать" aria-label="Прослушать vandens">🔊</button>
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">местн.</th>
+            <td><span class="stem">vanden</span><span class="end">yje</span>
+              <button class="speak" data-say="vandenyje" title="Прослушать" aria-label="Прослушать vandenyje">🔊</button>
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">мн. ч.</th>
+            <td><span class="stem">vanden</span><span class="end">ys</span>
+              <button class="speak" data-say="vandenys" title="Прослушать" aria-label="Прослушать vandenys">🔊</button>
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">род. мн.</th>
+            <td><span class="stem">vanden</span><span class="end">ų</span>
+              <button class="speak" data-say="vandenų" title="Прослушать" aria-label="Прослушать vandenų">🔊</button>
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">местн. мн.</th>
+            <td><span class="stem">vanden</span><span class="end">yse</span>
+              <button class="speak" data-say="vandenyse" title="Прослушать" aria-label="Прослушать vandenyse">🔊</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="example">
+        <div class="ex-lt" lang="lt">
+          Prašom stiklinę vandens.
+          <button class="speak" data-say="Prašom stiklinę vandens." title="Прослушать" aria-label="Прослушать пример">🔊</button>
+        </div>
+        <div class="ex-ru">Стакан воды, пожалуйста.</div>
+      </div>
+
+      <div class="actions">
+        <button class="btn primary" id="remember" type="button">Запомнил →</button>
+      </div>
+      <p class="card-status" id="card-status" role="status" aria-live="polite"></p>
     </article>
-    <section class="audio-panel">
-      <div class="audio-title">Литовское произношение</div>
+
+    <section class="card audio-panel" aria-labelledby="audio-title">
+      <h2 class="audio-title" id="audio-title">Литовское произношение</h2>
       <label for="voice">Голос Android / Chrome</label>
       <select id="voice"><option>Поиск литовского голоса…</option></select>
-      <div class="controls"><button id="test" class="secondary">Проверить голос</button><button id="stop" class="secondary">Остановить</button></div>
+      <div class="controls">
+        <button id="test" class="btn ghost" type="button">Проверить голос</button>
+        <button id="stop" class="btn ghost" type="button">Остановить</button>
+      </div>
       <p id="status" role="status">Ищу установленный голос литовского языка (lt-LT / lt_LT).</p>
     </section>
+
     <p class="note">Тестовый прототип. Прогресс и данные пользователя не собираются.</p>
   </main>
   <script src="./app.js"></script>
