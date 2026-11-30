@@ -57,8 +57,18 @@
     selectedVoice = voices[Number(select.value)] || voices[0];
     status.textContent = 'Выбран голос: ' + selectedVoice.name + ' · ' + selectedVoice.lang;
   });
-  document.getElementById('test').addEventListener('click', () => speak('Labas! Vanduo yra šaltas. Norėčiau vandens. Aš geriu vandenį.'));
+  document.getElementById('test').addEventListener('click', () => speak('Labas! Vanduo. Vandens. Vandenyje. Vandenys. Vandenų. Vandenyse. Prašom stiklinę vandens.'));
   document.getElementById('stop').addEventListener('click', () => synth && synth.cancel());
+
+  const rememberButton = document.getElementById('remember');
+  const cardStatus = document.getElementById('card-status');
+  if (rememberButton && cardStatus) {
+    rememberButton.addEventListener('click', () => {
+      rememberButton.disabled = true;
+      rememberButton.textContent = 'Запомнил ✓';
+      cardStatus.textContent = 'Отметка действует только в этом демонстрационном просмотре.';
+    });
+  }
 
   if (synth) {
     refreshVoices();
